@@ -1,5 +1,5 @@
 function App() {
-  return <>Welcome Home !</>;
+  return <>Welcome home !</>;
 }
 
 export default App;
