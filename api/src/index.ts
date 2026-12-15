@@ -35,6 +35,16 @@ app.get("/questionss", async (req, res) => {
   res.json(rows);
 });
 
+app.get("/levels", async (req, res) => {
+  const { rows } = await db.query("SELECT id, name, min_score FROM level");
+  res.json(rows);
+});
+
+app.get("/scores", async (req, res) => {
+  const { rows } = await db.query("SELECT id, player_name, score FROM score");
+  res.json(rows);
+});
+
 app.listen(PORT, () => {
   console.log(`API available on http://localhost:${PORT} !`);
 });
