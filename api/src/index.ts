@@ -23,6 +23,35 @@ app.get("/", async (req, res) => {
   res.json(rows);
 });
 
+app.get("/quizs", async (req, res) => {
+  const { rows } = await db.query("SELECT id, title, img_url FROM quiz");
+  res.json(rows);
+});
+
+app.get("/questionss", async (req, res) => {
+  const { rows } = await db.query(
+    "SELECT id, quiz_id, question, option_1, option_2, option_3, option_4, correct_option FROM questions",
+  );
+  res.json(rows);
+});
+
+app.get("/levels", async (req, res) => {
+  const { rows } = await db.query("SELECT id, name, min_score FROM level");
+  res.json(rows);
+});
+
+app.get("/scores", async (req, res) => {
+  const { rows } = await db.query("SELECT id, player_name, score FROM score");
+  res.json(rows);
+});
+
+app.get("/articles", async (req, res) => {
+  const { rows } = await db.query(
+    "SELECT id, title, update_date, content FROM article",
+  );
+  res.json(rows);
+});
+
 app.listen(PORT, () => {
   console.log(`API available on http://localhost:${PORT} !`);
 });
