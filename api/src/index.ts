@@ -45,6 +45,13 @@ app.get("/scores", async (req, res) => {
   res.json(rows);
 });
 
+app.get("/articles", async (req, res) => {
+  const { rows } = await db.query(
+    "SELECT id, title, update_date, content FROM article",
+  );
+  res.json(rows);
+});
+
 app.listen(PORT, () => {
   console.log(`API available on http://localhost:${PORT} !`);
 });
