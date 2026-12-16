@@ -1,0 +1,26 @@
+.quiz-card {
+  width: 12rem;
+  margin: 0;
+  text-align: center;
+  cursor: pointer;
+}
+
+.quiz-card img {
+  display: block;
+  width: 100%;
+}
+
+.quiz-card figcaption {
+  margin-top: 0.5rem;
+  font-weight: bold;
+}
+
+@media (max-width: 678px) {
+  .quiz-card {
+    width: 10rem;
+  }
+
+  .quiz-card figcaption {
+    font-size: 1rem;
+  }
+}

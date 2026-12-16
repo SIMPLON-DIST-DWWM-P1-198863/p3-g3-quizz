@@ -1,0 +1,15 @@
+.quizzes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin: 2rem auto;
+  padding: 0;
+  list-style: none;
+}
+
+@media (max-width: 678px) {
+  .quizzes {
+    margin: 1rem;
+  }
+}
