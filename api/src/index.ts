@@ -6,7 +6,6 @@ import { questionsRouter } from "./routes/questions.js";
 import { levelRouter } from "./routes/level.js";
 import { scoreRouter } from "./routes/score.js";
 import { articleRouter } from "./routes/article.js";
-import { db } from "./lib/database.js";
 
 config();
 const { API_PORT } = process.env;
