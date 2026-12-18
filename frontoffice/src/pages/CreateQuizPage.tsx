@@ -1,4 +1,5 @@
 import type { SubmitEvent } from "react";
+import { toast } from "react-toastify";
 
 export default function CreateQuizPage() {
   const hSubmit = (evt: SubmitEvent<HTMLFormElement>) => {
@@ -11,6 +12,7 @@ export default function CreateQuizPage() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(data),
     });
+    toast("Quiz créé avec succès !");
   };
 
   return (
@@ -19,11 +21,11 @@ export default function CreateQuizPage() {
       <form onSubmit={hSubmit}>
         <label>
           Title
-          <input type="text" name="name" />
+          <input type="text" name="title" />
         </label>
         <label>
           Image
-          <input type="url" name="image" />
+          <input type="url" name="img_url" />
         </label>
         <button type="submit">Enregistrer</button>
       </form>

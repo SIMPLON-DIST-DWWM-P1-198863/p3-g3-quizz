@@ -9,9 +9,10 @@ quizRouter.get("/", async (req, res) => {
 });
 
 quizRouter.post("/", async (req, res) => {
+  const { title, img_url } = req.body;
   const { rows } = await db.query(
     `INSERT INTO quiz (title, img_url) VALUES ($1, $2)`,
-    [req.body.title, req.body.img_url],
+    [title, img_url],
   );
 
   res.json(rows);
