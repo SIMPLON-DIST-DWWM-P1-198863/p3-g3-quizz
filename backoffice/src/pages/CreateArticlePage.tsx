@@ -14,7 +14,7 @@ function CreateArticlePage() {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(data),
     });
-    navigate("/articles");
+    navigate("/");
   };
 
   return (

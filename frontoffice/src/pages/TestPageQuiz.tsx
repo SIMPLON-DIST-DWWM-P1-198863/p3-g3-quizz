@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Link } from "react-router";
 import QuizCard from "../components/QuizCard";
 import "./TestPageQuiz.css";
 
@@ -23,13 +24,18 @@ function TestPageQuiz() {
   }, []);
 
   return (
-    <ul className="quizzes">
-      {quizzes.map((quiz) => (
-        <li key={quiz.id}>
-          <QuizCard quiz={quiz} />
-        </li>
-      ))}
-    </ul>
+    <>
+      <p>
+        <Link to="/articles">Voir les articles</Link>
+      </p>
+      <ul className="quizzes">
+        {quizzes.map((quiz) => (
+          <li key={quiz.id}>
+            <QuizCard quiz={quiz} />
+          </li>
+        ))}
+      </ul>
+    </>
   );
 }
 

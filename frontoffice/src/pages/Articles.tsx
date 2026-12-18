@@ -25,9 +25,6 @@ function Articles() {
   return (
     <div>
       <h1>Articles</h1>
-      <p>
-        <Link to="/createArticle">Créer un article</Link>
-      </p>
       <ul>
         {articles.map((article) => (
           <li key={article.id}>
