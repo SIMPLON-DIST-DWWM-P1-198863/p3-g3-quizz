@@ -1,4 +1,4 @@
-import express from "express";
+import express, { json } from "express";
 import { config } from "dotenv";
 import cors from "cors";
 import { quizRouter } from "./routes/quiz.js";
@@ -6,13 +6,13 @@ import { questionsRouter } from "./routes/questions.js";
 import { levelRouter } from "./routes/level.js";
 import { scoreRouter } from "./routes/score.js";
 import { articleRouter } from "./routes/article.js";
-import { db } from "./lib/database.js";
 
 config();
 const { API_PORT } = process.env;
 const PORT = API_PORT;
 const app = express();
 app.use(cors());
+app.use(json());
 
 app.use("/quizs", quizRouter);
 app.use("/questionss", questionsRouter);
