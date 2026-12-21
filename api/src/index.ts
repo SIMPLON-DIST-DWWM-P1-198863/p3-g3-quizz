@@ -1,38 +1,24 @@
 import express from "express";
 import { config } from "dotenv";
 import cors from "cors";
-import { Pool } from "pg";
+import { quizRouter } from "./routes/quiz.js";
+import { questionsRouter } from "./routes/questions.js";
+import { levelRouter } from "./routes/level.js";
+import { scoreRouter } from "./routes/score.js";
+import { articleRouter } from "./routes/article.js";
+import { db } from "./lib/database.js";
 
 config();
-const { API_PORT, DB_HOST, DB_PORT, DB_USER, DB_PASSWORD, DB_DATABASE } =
-  process.env;
+const { API_PORT } = process.env;
 const PORT = API_PORT;
 const app = express();
 app.use(cors());
 
-const db = new Pool({
-  host: DB_HOST,
-  port: Number(DB_PORT),
-  user: DB_USER,
-  password: DB_PASSWORD,
-  database: DB_DATABASE,
-});
-
-app.get("/", async (req, res) => {
-  const { rows } = await db.query("SELECT 1+1;");
-  res.json(rows);
-});
-
-// recup tout les quiz pour la homepage
-app.get("/quiz", async (req, res) => {
-  try {
-    const { rows } = await db.query("SELECT * FROM quiz");
-    res.json(rows);
-  } catch (err) {
-    console.log(err);
-    res.status(500).send("erreur");
-  }
-});
+app.use("/quizs", quizRouter);
+app.use("/questionss", questionsRouter);
+app.use("/levels", levelRouter);
+app.use("/scores", scoreRouter);
+app.use("/articles", articleRouter);
 
 app.listen(PORT, () => {
   console.log(`API available on http://localhost:${PORT} !`);
