@@ -1,12 +1,12 @@
 import { Route, Routes } from "react-router";
-import TestPageQuiz from "./pages/TestPageQuiz";
+import HomePage from "./pages/HomePage";
 import Articles from "./pages/Articles";
 import ArticlePage from "./pages/ArticlePage";
 
 function App() {
   return (
     <Routes>
-      <Route path="/" element={<TestPageQuiz />} />
+      <Route path="/" element={<HomePage />} />
       <Route path="/articles" element={<Articles />} />
       <Route path="/articles/:rawId" element={<ArticlePage />} />
     </Routes>

@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
 import QuizCard from "../components/QuizCard";
-import "./TestPageQuiz.css";
+import "./HomePage.css";
 
 type Quiz = {
   id: number;
@@ -9,7 +9,7 @@ type Quiz = {
   img_url: string;
 };
 
-function TestPageQuiz() {
+function HomePage() {
   const [quizzes, setQuizzes] = useState<Quiz[]>([]);
 
   useEffect(() => {
@@ -39,4 +39,4 @@ function TestPageQuiz() {
   );
 }
 
-export default TestPageQuiz;
+export default HomePage;
