@@ -19,6 +19,11 @@
   text-decoration: none;
 }
 
+.homepage a:hover {
+  color: var(--purple);
+  transition: 0.5s;
+}
+
 .quizzes {
   display: flex;
   flex-wrap: wrap;
