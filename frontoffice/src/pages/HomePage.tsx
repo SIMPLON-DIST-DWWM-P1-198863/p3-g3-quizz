@@ -24,10 +24,7 @@ function HomePage() {
   }, []);
 
   return (
-    <>
-      <p>
-        <Link to="/articles">Voir les articles</Link>
-      </p>
+    <main className="homepage">
       <ul className="quizzes">
         {quizzes.map((quiz) => (
           <li key={quiz.id}>
@@ -35,7 +32,13 @@ function HomePage() {
           </li>
         ))}
       </ul>
-    </>
+      <p>
+        <Link to="/createQuiz">Créer son propre quiz</Link>
+      </p>
+      <p>
+        <Link to="/articles">Voir les articles</Link>
+      </p>
+    </main>
   );
 }
 
