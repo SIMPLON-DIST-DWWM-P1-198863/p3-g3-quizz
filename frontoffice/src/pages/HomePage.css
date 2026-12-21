@@ -1,15 +1,42 @@
+.homepage {
+  padding: 2rem 1rem;
+}
+
+.homepage p {
+  margin: 0 0 0.75rem;
+  text-align: center;
+  font-weight: bold;
+}
+
+.homepage a {
+  color: var(--pink);
+  text-decoration: none;
+}
+
+.homepage a:hover {
+  color: var(--purple);
+  transition: 0.5s;
+}
+
 .quizzes {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 1.5rem;
-  margin: 2rem auto;
+  gap: 2rem;
+  max-width: 46rem;
+  margin: 1.5rem auto 2rem;
   padding: 0;
   list-style: none;
 }
 
+
 @media (max-width: 678px) {
+  .homepage {
+    padding: 1rem;
+  }
+
   .quizzes {
-    margin: 1rem;
+    gap: 1rem;
+    max-width: 21rem;
   }
 }

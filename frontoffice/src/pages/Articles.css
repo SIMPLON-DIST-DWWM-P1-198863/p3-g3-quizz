@@ -1,0 +1,9 @@
+.articles a {
+  color: var(--pink);
+  text-decoration: none;
+}
+
+.articles a:hover {
+  color: var(--purple);
+  transition: 0.5s;
+}

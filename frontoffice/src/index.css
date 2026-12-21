@@ -1,0 +1,15 @@
+:root {
+  --black: #13111c;
+  --dark: #221c35;
+  --purple: #a855f7;
+  --pink: #ec4889;
+  --white: #faf5ff;
+  --blue: #2563eb;
+}
+
+body {
+  margin: 0;
+  background-color: var(--black);
+  color: var(--white);
+  font-family: "Montserrat", sans-serif;
+}

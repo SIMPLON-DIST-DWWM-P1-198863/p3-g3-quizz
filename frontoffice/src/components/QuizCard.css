@@ -1,17 +1,20 @@
 .quiz-card {
-  width: 12rem;
+  width: 14rem;
   margin: 0;
   text-align: center;
-  cursor: pointer;
 }
 
 .quiz-card img {
   display: block;
   width: 100%;
+  background-color: var(--dark);
+  border: 0.1rem solid var(--purple);
+  border-radius: 0.5rem;
 }
 
 .quiz-card figcaption {
   margin-top: 0.5rem;
+  font-size: 1.2rem;
   font-weight: bold;
 }
 

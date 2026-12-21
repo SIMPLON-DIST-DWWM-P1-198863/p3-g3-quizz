@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router";
+import "./Articles.css";
 
 type Article = {
   id: number;
@@ -23,7 +24,7 @@ function Articles() {
   }, []);
 
   return (
-    <div>
+    <div className="articles">
       <h1>Articles</h1>
       <ul>
         {articles.map((article) => (
