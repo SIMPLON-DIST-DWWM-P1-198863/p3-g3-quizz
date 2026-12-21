@@ -25,6 +25,7 @@ function HomePage() {
 
   return (
     <main className="homepage">
+      <h2>Quiz disponibles :</h2>
       <ul className="quizzes">
         {quizzes.map((quiz) => (
           <li key={quiz.id}>

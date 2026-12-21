@@ -2,6 +2,12 @@
   padding: 2rem 1rem;
 }
 
+.homepage h2 {
+  margin: 0;
+  text-align: center;
+  font-size: 1.5rem;
+}
+
 .homepage p {
   margin: 0 0 0.75rem;
   text-align: center;
@@ -11,11 +17,6 @@
 .homepage a {
   color: var(--pink);
   text-decoration: none;
-}
-
-.homepage a:hover {
-  color: var(--purple);
-  transition: 0.5s;
 }
 
 .quizzes {
@@ -28,7 +29,6 @@
   padding: 0;
   list-style: none;
 }
-
 
 @media (max-width: 678px) {
   .homepage {
